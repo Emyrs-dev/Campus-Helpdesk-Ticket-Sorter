@@ -1,0 +1,31 @@
+queue_position,ticket_id,date_submitted,location,complaint,predicted_category,department,priority,response_time
+1,T002,2026-09-01,Hostel B,"There is a SPARKING socket in Room 12, it is very dangerous",Electricity,Electrical Services,High,Within 4 hours
+2,T003,2026-09-01,Online,I cannot register my courses on the portal and the registration deadline is today,Course Registration,Academic Registry,High,Within 4 hours
+3,T005,2026-09-02,Hostel A,No power in the whole hostel since morning,Electricity,Electrical Services,High,Within 4 hours
+4,T008,2026-09-03,Hostel B,My room door lock is broken and I cannot lock my room,Hostel Maintenance,Works & Maintenance,High,Within 4 hours
+5,T014,2026-09-05,Faculty of Science,Wi-Fi keeps disconnecting in Lecture Hall 2 during our online test,Network Issue,ICT Unit (Network),High,Within 4 hours
+6,T015,2026-09-05,Online,"The portal page is not loading, I cannot print my exam card",Student Portal,ICT Unit (Portal Support),High,Within 4 hours
+7,T016,2026-09-06,Hostel A,Water is flooding the corridor from a burst pipe!,Hostel Maintenance,Works & Maintenance,High,Within 4 hours
+8,T020,2026-09-07,Hostel C,Electric shock from the switch in room 5,Electricity,Electrical Services,High,Within 4 hours
+9,T030,2026-09-10,Hostel A,"Smoke coming from the socket near my bed, please come urgently!",Electricity,Electrical Services,High,Within 4 hours
+10,T001,2026-09-01,Hostel A,The WiFi in Hostel A has not been working since yesterday!!,Network Issue,ICT Unit (Network),Medium,Within 24 hours
+11,T004,2026-09-02,Hostel C,The tap in the bathroom is leaking and the toilet is blocked.,Hostel Maintenance,Works & Maintenance,Medium,Within 24 hours
+12,T006,2026-09-02,Online,Student portal shows ERROR 500 when I try to login,Student Portal,ICT Unit (Portal Support),Medium,Within 24 hours
+13,T009,2026-09-03,Online,I forgot my portal password and cannot reset it,Student Portal,ICT Unit (Portal Support),Medium,Within 24 hours
+14,T010,2026-09-04,Admin Block,"My course registration form was rejected, I need help to add a course",Course Registration,Academic Registry,Medium,Within 24 hours
+15,T013,2026-09-05,Unknown,The ceiling fan in my room is not working,Electricity,Electrical Services,Medium,Within 24 hours
+16,T017,2026-09-06,Hostel B,The light bulb in the reading room is not working,Electricity,Electrical Services,Medium,Within 24 hours
+17,T018,2026-09-06,Online,My name is misspelled on the course registration slip,Course Registration,Academic Registry,Medium,Within 24 hours
+18,T021,2026-09-07,Online,Cannot see my results on the student portal,Student Portal,ICT Unit (Portal Support),Medium,Within 24 hours
+19,T022,2026-09-08,Hostel A,The window in room 8 is broken and rain enters the room,Hostel Maintenance,Works & Maintenance,Medium,Within 24 hours
+20,T024,2026-09-08,Online,Course registration page says my school fees are not paid but I have paid,Course Registration,Academic Registry,Medium,Within 24 hours
+21,T025,2026-09-09,Hostel B,"Frequent power outage in Hostel B, generator not switched on",Electricity,Electrical Services,Medium,Within 24 hours
+22,T026,2026-09-09,Faculty of Science,No internet connection in the computer lab,Network Issue,ICT Unit (Network),Medium,Within 24 hours
+23,T027,2026-09-09,Hostel C,MY BED IS BROKEN AND THE MATTRESS IS TORN,Hostel Maintenance,Works & Maintenance,Medium,Within 24 hours
+24,T028,2026-09-10,Online,Website keeps logging me out of my student account,Student Portal,ICT Unit (Portal Support),Medium,Within 24 hours
+25,T031,2026-09-11,Hostel B,I cannot login to the wifi with my student portal password,Student Portal,ICT Unit (Portal Support),Medium,Within 24 hours
+26,T007,2026-09-03,Library,internet in the library is very slow...,Network Issue,ICT Unit (Network),Low,Within 3 days
+27,T019,2026-09-07,Library,Request: please add more wifi access points in the library,Network Issue,ICT Unit (Network),Low,Within 3 days
+28,T023,2026-09-08,Cafeteria,The cafeteria food was cold today,Other,Student Affairs Desk,Low,Within 3 days
+29,T029,2026-09-10,Library,Library printer is out of paper,Other,Student Affairs Desk,Low,Within 3 days
+30,T032,2026-09-11,Unknown,The wify in my room is not wrking,Other,Student Affairs Desk,Low,Within 3 days
